@@ -1,5 +1,7 @@
 <!doctype html>
 
+<!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -95,43 +97,46 @@
         "inLanguage": "en"
       }
     </script>
-  </head>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const hamburgerBtn = document.getElementById("hamburgerBtn");
-      const mobileMenu = document.getElementById("mobileMenu");
-      const closeMenu = document.getElementById("closeMenu");
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const hamburgerBtn = document.getElementById("hamburgerBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
 
-      if (hamburgerBtn && mobileMenu) {
-        hamburgerBtn.addEventListener("click", () => {
-          mobileMenu.classList.add("open");
-        });
-      }
+        if (hamburgerBtn && mobileMenu) {
+          hamburgerBtn.addEventListener("click", () => {
+            mobileMenu.classList.add("open");
+          });
+        }
 
-      if (closeMenu && mobileMenu) {
-        closeMenu.addEventListener("click", () => {
-          mobileMenu.classList.remove("open");
-        });
-      }
-
-      document.querySelectorAll(".mobile-nav-links a").forEach((link) => {
-        link.addEventListener("click", () => {
-          if (mobileMenu) {
+        if (closeMenu && mobileMenu) {
+          closeMenu.addEventListener("click", () => {
             mobileMenu.classList.remove("open");
+          });
+        }
+
+        document.querySelectorAll(".mobile-nav-links a").forEach((link) => {
+          link.addEventListener("click", () => {
+            if (mobileMenu) {
+              mobileMenu.classList.remove("open");
+            }
+          });
+        });
+
+        document.querySelectorAll("[data-dialog-open]").forEach((button) => {
+          const dialog = document.getElementById(button.dataset.dialogOpen);
+
+          if (dialog instanceof HTMLDialogElement) {
+            button.addEventListener("click", () => {
+              if (!dialog.open) {
+                dialog.showModal();
+              }
+            });
           }
         });
       });
-
-      const reneInfoOpen = document.getElementById("rene-info-open");
-      const reneInfoDialog = document.getElementById("rene-info-dialog");
-
-      if (reneInfoOpen && reneInfoDialog) {
-        reneInfoOpen.addEventListener("click", () => {
-          reneInfoDialog.showModal();
-        });
-      }
-    });
-  </script>
+    </script>
+  </head>
   <body>
     <header>
       <nav class="navbar">
@@ -223,6 +228,125 @@
         <div class="resource-block resonanz-depth-block">
           <h2>Personal accounts</h2>
           <div class="resonanz-depth-list">
+            <article class="article-item resonanz-depth-card">
+              <blockquote class="resonanz-depth-quote">
+                Emmylou’s journey back to life
+              </blockquote>
+
+              <div class="resonanz-depth-text">
+                <p>
+                  I had been living with chronic pain since 2016. In January
+                  2024, I developed pneumonia, after which I began experiencing
+                  symptoms of Long Covid / ME/CFS. My life changed from one
+                  moment to the next. For a long time, I was severely limited
+                  and could no longer do many of the things I had previously
+                  taken for granted.
+                  <b
+                    >I could only be out of bed for a total of 30 minutes a
+                    day.</b
+                  >
+                  I tried many things in the hope of finally getting better. But
+                  nothing helped in the long term. My fear that my condition
+                  might deteriorate further kept growing.
+                </p>
+
+                <p>
+                  <b
+                    >When I first heard about Pain Reprocessing Therapy (PRT), I
+                    was initially very sceptical and even afraid of it.</b
+                  >
+                  The information I found about it on social media made me feel
+                  uncertain. I was afraid that the therapy might cause me to
+                  push beyond my limits and trigger a crash.
+                </p>
+
+                <p>
+                  <b
+                    >It was only through your podcast that I was able to let go
+                    of some of that fear.</b
+                  >
+                  I began to learn more about the method and eventually decided
+                  to take part in a course for patients. At the time, I thought
+                  to myself: I can give it a try.
+                  <b
+                    >I don't have to do anything that doesn't feel safe to me or
+                    that could trigger a crash.</b
+                  >
+                </p>
+
+                <p>
+                  But the very thing I had been so afraid of did not happen.
+                  Quite the opposite: step by step, I began to regain my life.
+                  Over time, I came to understand more and more about what was
+                  happening in my body and nervous system. I learnt to respond
+                  to my symptoms with less fear and to trust my body again. I
+                  began to realise that I was not simply helpless and that
+                  change might be possible.
+                  <b>This experience fundamentally changed my life.</b>
+                </p>
+
+                <p>
+                  I wanted to learn more about how PRT works and how I could
+                  support others on their journey. So I began training as a PRT
+                  therapist with Howard Schubiner and Alan Gordon. Today I'm
+                  doing very well again, thanks to your podcast 😉
+                  <b
+                    >Today I support people with ME/CFS and chronic pain on
+                    their own journeys back to life.</b
+                  >
+                </p>
+              </div>
+
+              <div class="resonanz-depth-meta">
+                <span>- Emmylou</span>
+
+                <button
+                  type="button"
+                  class="resonanz-more-info"
+                  id="emmylou-info-open"
+                  data-dialog-open="emmylou-info-dialog"
+                >
+                  Link to Emmylou’s website
+                </button>
+              </div>
+            </article>
+            <dialog
+              class="resonanz-info-dialog"
+              id="emmylou-info-dialog"
+              aria-labelledby="emmylou-info-title"
+            >
+              <div class="resonanz-info-dialog-content">
+                <form method="dialog">
+                  <button
+                    type="submit"
+                    class="resonanz-info-close"
+                    aria-label="Close window"
+                  >
+                    ×
+                  </button>
+                </form>
+
+                <h3 id="emmylou-info-title">
+                  Pain Reprocessing Therapy for chronic pain, Long Covid and
+                  ME/CFS
+                </h3>
+
+                <p>
+                  As a physiotherapist specialising in chronic pain, Emmylou
+                  offers online support through PRT, particularly for people
+                  with Long Covid / ME/CFS and chronic pain:
+                </p>
+
+                <a
+                  href="https://www.reitkunst-les-longchamps.ch/"
+                  target="_blank"
+                  rel="noopener"
+                  class="resonanz-info-link"
+                >
+                  Emmylou's website: www.reitkunst-les-longchamps.ch
+                </a>
+              </div>
+            </dialog>
             <article class="article-item resonanz-depth-card">
               <blockquote class="resonanz-depth-quote">
                 “Your podcast changed my life.”
@@ -320,6 +444,7 @@
                 <button
                   class="resonanz-more-info"
                   id="rene-info-open"
+                  data-dialog-open="rene-info-dialog"
                   type="button"
                 >
                   More info
