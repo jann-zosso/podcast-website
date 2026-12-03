@@ -8,7 +8,7 @@
 
     <meta
       name="description"
-      content="Background to the SO LONG COVID podcast: How did the idea come about, and why does it matter?"
+      content="Background to the SO LONG COVID podcast, featuring the recovery stories of Jann Zosso, Jasna Cotting, Marlen Reusser and Patricia Purtschert: How did the idea come about, and why does it matter?"
     />
 
     <link rel="canonical" href="https://solongcovid.ch/en/about.html" />
@@ -74,9 +74,7 @@
         "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
         "sameAs": [
           "https://www.instagram.com/so.long.covid/",
-          "https://open.spotify.com/show/7ohnJlQQznvnSiCzD8qpfz",
-          "https://www.youtube.com/@SOLONGCOVID",
-          "https://podcasts.apple.com/ch/podcast/so-long-covid/id1874681051"
+          "https://www.youtube.com/@SOLONGCOVID"
         ],
         "contactPoint": [
           {
@@ -96,14 +94,62 @@
         "@id": "https://solongcovid.ch/en/about.html#about",
         "url": "https://solongcovid.ch/en/about.html",
         "name": "About | SO LONG COVID",
-        "description": "Background to the SO LONG COVID podcast: How did the idea come about, and why does it matter?",
+        "description": "Background to the SO LONG COVID podcast, featuring the recovery stories of Jann Zosso, Jasna Cotting, Marlen Reusser and Patricia Purtschert: How did the idea come about, and why does it matter?",
         "isPartOf": {
           "@id": "https://solongcovid.ch/#website"
         },
         "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
+          "@type": "Organization",
+          "@id": "https://solongcovid.ch/#shift-studio",
+          "name": "Shift Studio"
         },
-        "inLanguage": "en"
+        "inLanguage": "en",
+        "mainEntity": {
+          "@type": "PodcastSeries",
+          "@id": "https://solongcovid.ch/#podcast",
+          "name": "SO LONG COVID",
+          "url": "https://solongcovid.ch/"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Long Covid"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jann-zosso",
+            "name": "Jann Zosso",
+            "url": "https://jannzosso.ch/",
+            "sameAs": [
+              "https://jannzosso.ch/",
+              "https://orcid.org/0000-0002-2671-7531"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jasna-cotting",
+            "name": "Jasna Cotting"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-marlen-reusser",
+            "name": "Marlen Reusser",
+            "url": "https://marlenreusser.com/",
+            "sameAs": [
+              "https://marlenreusser.com/",
+              "https://www.wikidata.org/wiki/Q30584542"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-patricia-purtschert",
+            "name": "Patricia Purtschert",
+            "honorificPrefix": "Prof.",
+            "sameAs": [
+              "https://www.izfg.unibe.ch/ueber_uns/team/personen/purtschert_patricia/index_ger.html"
+            ]
+          }
+        ]
       }
     </script>
 
@@ -228,11 +274,14 @@
         <section class="container home-section about-content">
           <p>
             The Covid pandemic is over and life has returned to normal — but not
-            for everyone. Jann, Jasna, Marlen and Patricia are among the
-            estimated 300,000 people in Switzerland with Long Covid. Fatigue,
-            exercise intolerance, muscle pain and cognitive problems severely
-            restrict their everyday lives and their condition is considered
-            incurable.
+            for everyone. Jann Zosso, Jasna Cotting,
+            <a href="https://marlenreusser.com/" target="_blank" rel="noopener"
+              >Marlen Reusser</a
+            >
+            and Patricia Purtschert are among the estimated 300,000 people in
+            Switzerland with Long Covid. Fatigue, exercise intolerance, muscle
+            pain and cognitive problems severely restrict their everyday lives
+            and their condition is considered incurable.
           </p>
 
           <br />
@@ -269,7 +318,7 @@
               >Prof. Paul Garner</a
             >,
             <a href="https://www.help-app.de/" target="_blank" rel="noopener"
-              >Dr. Antje Kalweit</a
+              >Dr. Antje Kallweit</a
             >,
             <a
               href="https://unlearnyourpain.com/"
@@ -283,6 +332,9 @@
               rel="noopener"
               >Prof. Silje Endresen Reme</a
             >,
+            <a href="https://andreas-immel.ch/" target="_blank" rel="noopener"
+              >Andreas Immel</a
+            >,
             <a
               href="https://www.unispital-basel.ch/zuweisende/klinik-uebersicht/zuweisende-medizinische-poliklinik"
               target="_blank"
@@ -295,7 +347,7 @@
               rel="noopener"
               >Prof. Rainer Schäfert</a
             >
-            und
+            and
             <a
               href="https://www.bath.ac.uk/profiles/professor-monica-greco-head-of-department-of-social-policy-sciences-monica-greco/"
               target="_blank"

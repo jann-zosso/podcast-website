@@ -6,7 +6,7 @@
     <title>About | SO LONG COVID</title>
     <meta
       name="description"
-      content="Die Hintergründe zum Podcast SO LONG COVID: Wie ist die Idee entstanden? Und warum ist er wichtig?"
+      content="Die Hintergründe zum Podcast SO LONG COVID mit den Genesungsgeschichten von Jann Zosso, Jasna Cotting, Marlen Reusser und Patricia Purtschert: Wie ist die Idee entstanden? Und warum ist er wichtig?"
     />
     <!-- Favicon -->
     <link rel="icon" href="/assets/favicon/favicon-48.png" sizes="48x48" />
@@ -81,14 +81,62 @@
         "@id": "https://solongcovid.ch/about.html#about",
         "url": "https://solongcovid.ch/about.html",
         "name": "About | SO LONG COVID",
-        "description": "Die Hintergründe zum Podcast SO LONG COVID: Wie ist die Idee entstanden? Und warum ist er wichtig?",
+        "description": "Die Hintergründe zum Podcast SO LONG COVID mit den Genesungsgeschichten von Jann Zosso, Jasna Cotting, Marlen Reusser und Patricia Purtschert: Wie ist die Idee entstanden? Und warum ist er wichtig?",
         "isPartOf": {
           "@id": "https://solongcovid.ch/#website"
         },
         "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
+          "@type": "Organization",
+          "@id": "https://solongcovid.ch/#shift-studio",
+          "name": "Shift Studio"
         },
-        "inLanguage": "de"
+        "inLanguage": "de",
+        "mainEntity": {
+          "@type": "PodcastSeries",
+          "@id": "https://solongcovid.ch/#podcast",
+          "name": "SO LONG COVID",
+          "url": "https://solongcovid.ch/"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Long Covid"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jann-zosso",
+            "name": "Jann Zosso",
+            "url": "https://jannzosso.ch/",
+            "sameAs": [
+              "https://jannzosso.ch/",
+              "https://orcid.org/0000-0002-2671-7531"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jasna-cotting",
+            "name": "Jasna Cotting"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-marlen-reusser",
+            "name": "Marlen Reusser",
+            "url": "https://marlenreusser.com/",
+            "sameAs": [
+              "https://marlenreusser.com/",
+              "https://www.wikidata.org/wiki/Q30584542"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-patricia-purtschert",
+            "name": "Patricia Purtschert",
+            "honorificPrefix": "Prof.",
+            "sameAs": [
+              "https://www.izfg.unibe.ch/ueber_uns/team/personen/purtschert_patricia/index_ger.html"
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -201,11 +249,15 @@
         <section class="container home-section about-content">
           <p>
             Die Covid-Pandemie ist vorbei, das Leben geht normal weiter - aber
-            nicht für alle. Jann, Jasna, Marlen und Patricia gehören zu den
-            schätzungsweise 300'000 Menschen in der Schweiz mit Long Covid.
-            Fatigue, Belastungsintoleranz, Muskelschmerzen und kognitive
-            Störungen schränken ihren Alltag massiv ein, bislang gilt die
-            Krankheit als unheilbar.
+            nicht für alle. Jann Zosso, Jasna Cotting,
+            <a href="https://marlenreusser.com/" target="_blank" rel="noopener"
+              >Marlen Reusser</a
+            >
+            und Patricia Purtschert gehören zu den schätzungsweise 300'000
+            Menschen in der Schweiz mit Long Covid. Fatigue,
+            Belastungsintoleranz, Muskelschmerzen und kognitive Störungen
+            schränken ihren Alltag massiv ein, bislang gilt die Krankheit als
+            unheilbar.
           </p>
           <br />
           <p>
@@ -239,7 +291,7 @@
               >Prof. Paul Garner</a
             >,
             <a href="https://www.help-app.de/" target="_blank" rel="noopener"
-              >Dr. Antje Kalweit</a
+              >Dr. Antje Kallweit</a
             >,
             <a
               href="https://unlearnyourpain.com/"

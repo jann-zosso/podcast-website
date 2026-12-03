@@ -1,7 +1,5 @@
 <!doctype html>
 
-<!doctype html>
-
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -66,9 +64,7 @@
         "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
         "sameAs": [
           "https://www.instagram.com/so.long.covid/",
-          "https://open.spotify.com/show/7ohnJlQQznvnSiCzD8qpfz",
-          "https://www.youtube.com/@SOLONGCOVID",
-          "https://podcasts.apple.com/ch/podcast/so-long-covid/id1874681051"
+          "https://www.youtube.com/@SOLONGCOVID"
         ],
         "contactPoint": [
           {
@@ -80,23 +76,124 @@
         ]
       }
     </script>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
+        "@type": "CollectionPage",
         "@id": "https://solongcovid.ch/en/resonance.html#webpage",
         "url": "https://solongcovid.ch/en/resonance.html",
         "name": "Resonance | SO LONG COVID",
-        "description": "Media coverage, responses and messages about SO LONG COVID.",
+        "description": "Media coverage, responses and messages about SO LONG COVID: voices on the podcast, recovery from Long Covid and a neuroplastic understanding of persistent symptoms.",
         "isPartOf": {
           "@id": "https://solongcovid.ch/#website"
         },
         "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
+          "@type": "Organization",
+          "@id": "https://solongcovid.ch/#shift-studio",
+          "name": "Shift Studio"
         },
-        "inLanguage": "en"
+        "inLanguage": "en",
+        "about": [
+          {
+            "@type": "PodcastSeries",
+            "@id": "https://solongcovid.ch/#podcast",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/"
+          },
+          {
+            "@type": "Thing",
+            "name": "Long Covid"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "url": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "name": "Wie ein junger Freiburger Long Covid überwand",
+            "datePublished": "2026-04-29",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "about": {
+              "@id": "https://solongcovid.ch/#podcast"
+            },
+            "mentions": [
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-marlen-reusser",
+                "name": "Marlen Reusser"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-jann-zosso",
+                "name": "Jann Zosso"
+              }
+            ]
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.welt.de/gesundheit/plus6a33a3c07e682fc37fbfee87/long-covid-raubte-dieser-aerztin-die-lebensfreude-dann-wagte-sie-eine-umstrittene-therapie.html",
+            "url": "https://www.welt.de/gesundheit/plus6a33a3c07e682fc37fbfee87/long-covid-raubte-dieser-aerztin-die-lebensfreude-dann-wagte-sie-eine-umstrittene-therapie.html",
+            "name": "Long Covid raubte Jasna Cotting die Lebensfreude - dann wagte sie eine umstrittene Therapie",
+            "about": {
+              "@type": "Person",
+              "@id": "https://solongcovid.ch/#person-jasna-cotting",
+              "name": "Jasna Cotting"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.derbund.ch/long-covid-neuroplastische-methode-hilft-patienten-989792021268",
+            "url": "https://www.derbund.ch/long-covid-neuroplastische-methode-hilft-patienten-989792021268",
+            "name": "Nach Long-Covid-Therapie zurück auf den Gipfel",
+            "about": {
+              "@id": "https://solongcovid.ch/#person-jasna-cotting"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://freiburger-nachrichten.ch/story/258241/so-long-covid-zwei-genesene-erz%C3%A4hlen",
+            "url": "https://freiburger-nachrichten.ch/story/258241/so-long-covid-zwei-genesene-erz%C3%A4hlen",
+            "name": "So long, Covid!: Zwei Genesene erzählen",
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
+            ]
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "url": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "name": "Long Covid mit Hirntraining behandeln: Was steckt dahinter?",
+            "datePublished": "2026-10-30",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-andreas-immel",
+                "name": "Andreas Immel"
+              }
+            ]
+          }
+        ]
       }
     </script>
+
     <script>
       document.addEventListener("DOMContentLoaded", () => {
         const hamburgerBtn = document.getElementById("hamburgerBtn");
@@ -1320,9 +1417,28 @@
         <!-- MEDIA -->
         <div class="resource-block" id="medienberichte">
           <h2>Media coverage</h2>
-          <h3>PRESS</h3>
+          <h3>PRESS &amp; ONLINE</h3>
           <br />
           <div class="article-list">
+            <a
+              class="article-item"
+              href="https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter"
+              hreflang="de"
+              rel="noopener"
+              target="_blank"
+            >
+              <strong>
+                Treating Long Covid with brain training: what is behind it?
+              </strong>
+              <small>30.10.2026 - SRF</small>
+              <blockquote>
+                A therapeutic approach to Long Covid divides people affected and
+                experts alike. The idea is that the brain learned the symptoms
+                during an initial phase of illness and can unlearn them through
+                mental exercises. While some speak of recovery, others warn of
+                health risks.
+              </blockquote>
+            </a>
             <a
               class="article-item"
               href="https://www.tagesanzeiger.ch/long-covid-streit-um-neuroplastischen-therapieansatz-210957237541"
@@ -1477,16 +1593,6 @@
                 them, it changed everything.
               </blockquote>
             </a>
-            <a
-              class="article-item"
-              href="https://rabe.ch/beitrag/13-03-2026/so-long-covid-wir-wollen-den-diskurs-ergaenzen"
-              hreflang="de"
-              rel="noopener"
-              target="_blank"
-            >
-              <strong>Long Covid – “We want to broaden the debate”</strong>
-              <small>13.03.2026 - Radio Rabe</small>
-            </a>
           </div>
           <br />
           <h3>RADIO</h3>
@@ -1552,6 +1658,88 @@
               </blockquote>
             </a>
           </div>
+        </div>
+        <br />
+        <!-- Podcasts -->
+        <div class="resource-block" id="podcasts">
+          <h2>Podcast interviews</h2>
+          <a
+            class="article-item"
+            href="https://open.spotify.com/episode/59ReByqjIjwxuJtbE5SESS"
+            hreflang="de"
+            rel="noopener"
+            target="_blank"
+          >
+            <strong>
+              Jann Zosso – Neuroplasticity and the way out of Long Covid
+            </strong>
+            <small>18.10.2026 - Michael Cotting Podcast</small>
+            <blockquote>
+              Jann Zosso is a theoretical physicist who researches gravitation
+              and gravitational waves. During the final phase of his doctorate,
+              Jann developed severe Long Covid and was greatly restricted in his
+              everyday life. Through his partner Zita Bauer, he discovered the
+              “neuroplastic approach”, which helped him gradually return to his
+              usual life. Together with Zita, he told his story in the podcast
+              “So Long Covid”. In this episode, we talk about his illness and
+              recovery, neuroplasticity and the idea behind the mind–body
+              connection. We discuss how Jann views his own experience as a
+              scientist, what evidence there is for this approach, and what
+              feedback they have received from professionals and other people
+              affected.
+            </blockquote>
+          </a>
+          <a
+            class="article-item"
+            href="https://www.ich-werde-gesund.com/2026/10/08/janns-long-covid-genesung-und-zitas-rolle-als-partnerin-dabei/"
+            hreflang="de"
+            rel="noopener"
+            target="_blank"
+          >
+            <strong>
+              Jann’s recovery from Long Covid and Zita’s role as his partner
+            </strong>
+            <small>12.10.2026 - Ich werde gesund!</small>
+            <blockquote>
+              In the interview, Jann explains how he found his way out of Long
+              Covid. Afterwards, they both discuss how the period of illness
+              affected their relationship, the role played by Zita – Jann’s
+              partner – and what they would like to share with people like you.
+            </blockquote>
+          </a>
+          <a
+            class="article-item"
+            href="https://www.ich-werde-gesund.com/2026/07/27/jasnas-genesung-von-chronischer-postviraler-fatigue-post-covid/"
+            hreflang="de"
+            rel="noopener"
+            target="_blank"
+          >
+            <strong>
+              Jasna’s recovery from chronic post-viral fatigue / Post Covid
+            </strong>
+            <small>27.07.2026 - Ich werde gesund!</small>
+            <blockquote>
+              In the video interview and podcast, Jasna explains what brought
+              about the turning point and how she recovered fully.
+            </blockquote>
+          </a>
+          <a
+            class="article-item"
+            href="https://open.spotify.com/episode/3J4nYD8EjcghFmkTAtbSO5"
+            hreflang="de"
+            rel="noopener"
+            target="_blank"
+          >
+            <strong> Jann’s recovery from Post Covid and ME/CFS </strong>
+            <small>19.05.2026 - Superhelden Ohne Cape</small>
+            <blockquote>
+              In this episode, I talk to Jann about his Covid infection and the
+              resulting Post Covid and ME/CFS. In the podcast interview, he
+              describes how he went from being largely housebound to making a
+              full recovery. We also talk about the storytelling podcast project
+              “So Long Covid”, which grew out of his recovery journey.
+            </blockquote>
+          </a>
         </div>
       </section>
     </main>

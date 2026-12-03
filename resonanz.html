@@ -90,18 +90,117 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
+        "@type": "CollectionPage",
         "@id": "https://solongcovid.ch/resonanz.html#webpage",
         "url": "https://solongcovid.ch/resonanz.html",
         "name": "Resonanz | SO LONG COVID",
-        "description": "Medienberichte, Rückmeldungen und Nachrichten zu SO LONG COVID.",
+        "description": "Medienberichte, Rückmeldungen und Nachrichten zu SO LONG COVID: Stimmen zum Podcast, zur Genesung von Long Covid und zum neuroplastischen Krankheitsverständnis.",
         "isPartOf": {
           "@id": "https://solongcovid.ch/#website"
         },
         "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
+          "@type": "Organization",
+          "@id": "https://solongcovid.ch/#shift-studio",
+          "name": "Shift Studio"
         },
-        "inLanguage": "de"
+        "inLanguage": "de",
+        "about": [
+          {
+            "@type": "PodcastSeries",
+            "@id": "https://solongcovid.ch/#podcast",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/"
+          },
+          {
+            "@type": "Thing",
+            "name": "Long Covid"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "url": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "name": "Wie ein junger Freiburger Long Covid überwand",
+            "datePublished": "2026-04-29",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "about": {
+              "@id": "https://solongcovid.ch/#podcast"
+            },
+            "mentions": [
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-marlen-reusser",
+                "name": "Marlen Reusser"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-jann-zosso",
+                "name": "Jann Zosso"
+              }
+            ]
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.welt.de/gesundheit/plus6a33a3c07e682fc37fbfee87/long-covid-raubte-dieser-aerztin-die-lebensfreude-dann-wagte-sie-eine-umstrittene-therapie.html",
+            "url": "https://www.welt.de/gesundheit/plus6a33a3c07e682fc37fbfee87/long-covid-raubte-dieser-aerztin-die-lebensfreude-dann-wagte-sie-eine-umstrittene-therapie.html",
+            "name": "Long Covid raubte Jasna Cotting die Lebensfreude - dann wagte sie eine umstrittene Therapie",
+            "about": {
+              "@type": "Person",
+              "@id": "https://solongcovid.ch/#person-jasna-cotting",
+              "name": "Jasna Cotting"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.derbund.ch/long-covid-neuroplastische-methode-hilft-patienten-989792021268",
+            "url": "https://www.derbund.ch/long-covid-neuroplastische-methode-hilft-patienten-989792021268",
+            "name": "Nach Long-Covid-Therapie zurück auf den Gipfel",
+            "about": {
+              "@id": "https://solongcovid.ch/#person-jasna-cotting"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://freiburger-nachrichten.ch/story/258241/so-long-covid-zwei-genesene-erz%C3%A4hlen",
+            "url": "https://freiburger-nachrichten.ch/story/258241/so-long-covid-zwei-genesene-erz%C3%A4hlen",
+            "name": "So long, Covid!: Zwei Genesene erzählen",
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
+            ]
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "url": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "name": "Long Covid mit Hirntraining behandeln: Was steckt dahinter?",
+            "datePublished": "2026-10-30",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://solongcovid.ch/#person-andreas-immel",
+                "name": "Andreas Immel"
+              }
+            ]
+          }
+        ]
       }
     </script>
     <script>
@@ -1460,9 +1559,28 @@
         <!-- MEDIA -->
         <div class="resource-block" id="medienberichte">
           <h2>Medienecho</h2>
-          <h3>PRINT</h3>
+          <h3>PRINT & ONLINE</h3>
           <br />
           <div class="article-list">
+            <a
+              href="https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter"
+              target="_blank"
+              rel="noopener"
+              class="article-item"
+            >
+              <strong>
+                Long Covid mit Hirntraining behandeln: Was steckt dahinter?
+              </strong>
+              <small>30.10.2026 - SRF</small>
+              <blockquote>
+                Ein Therapieansatz bei Long Covid spaltet Betroffene wie
+                Fachleute. Die Idee: Das Gehirn habe die Symptome in einer
+                ersten Krankheitsphase erlernt und könne diese mit mentalen
+                Übungen wieder verlernen. Während die einen von Heilung
+                sprechen, warnen andere vor gesundheitlichen Risiken. Mit Jasna
+                Cotting und Andreas Immel.
+              </blockquote>
+            </a>
             <a
               href="https://www.tagesanzeiger.ch/long-covid-streit-um-neuroplastischen-therapieansatz-210957237541"
               target="_blank"
@@ -1639,7 +1757,7 @@
               <strong>Long Covid - «Wir wollen den Diskurs ergänzen»</strong>
               <small>13.03.2026 - Radio Rabe</small>
               <blockquote>
-                Zita Bauer und Jann Zosso haben gemeinsam ein ungabhängiges
+                Zita Bauer und Jann Zosso haben gemeinsam ein unabhängiges
                 Podcast-Projekt gestartet und rücken die Geschichten von Long
                 Covid genesenen Personen in den Fokus.
               </blockquote>

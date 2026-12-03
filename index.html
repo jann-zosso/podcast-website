@@ -55,18 +55,22 @@
             "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
             "sameAs": [
               "https://www.instagram.com/so.long.covid/",
-              "https://www.youtube.com/@SOLONGCOVID",
-              "https://open.spotify.com/show/7ohnJlQQznvnSiCzD8qpfz",
-              "https://podcasts.apple.com/ch/podcast/so-long-covid/id1874681051"
+              "https://www.youtube.com/@SOLONGCOVID"
             ],
             "contactPoint": [
               {
                 "@type": "ContactPoint",
                 "contactType": "general inquiries",
-                "email": "mailto:solongcovid@proton.me",
+                "email": "solongcovid@proton.me",
                 "availableLanguage": ["de", "en", "fr"]
               }
             ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Verein hinter dem unabhängigen Podcast-Projekt SO LONG COVID."
           },
           {
             "@type": "WebSite",
@@ -74,27 +78,81 @@
             "url": "https://solongcovid.ch/",
             "name": "SO LONG COVID",
             "publisher": {
-              "@id": "https://solongcovid.ch/#organization"
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://solongcovid.ch/#webpage",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "description": "Startseite der sechsteiligen Podcast-Serie SO LONG COVID über Genesung von Long Covid.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "de",
+            "mainEntity": {
+              "@id": "https://solongcovid.ch/#podcast"
             }
           },
           {
             "@type": "PodcastSeries",
             "@id": "https://solongcovid.ch/#podcast",
             "name": "SO LONG COVID",
-            "description": "Eine sechsteilige Podcast-Serie über Genesung von Long Covid.",
+            "description": "Eine sechsteilige Podcast-Serie, in der Jann Zosso, Jasna Cotting, Marlen Reusser und Patricia Purtschert von ihrer Erkrankung an Long Covid und ihrer Genesung erzählen.",
             "url": "https://solongcovid.ch/",
             "publisher": {
-              "@id": "https://solongcovid.ch/#organization"
+              "@id": "https://solongcovid.ch/#shift-studio"
             },
-            "inLanguage": ["gsw-CH", "de-CH"],
+            "image": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://open.spotify.com/show/7ohnJlQQznvnSiCzD8qpfz",
+              "https://podcasts.apple.com/ch/podcast/so-long-covid/id1874681051"
+            ],
+            "inLanguage": ["gsw-CH", "de-CH", "en"],
             "author": [
               {
-                "@type": "Person",
-                "name": "Zita Bauer"
+                "@id": "https://solongcovid.ch/#person-zita-bauer"
               },
               {
-                "@type": "Person",
-                "name": "Jann Zosso"
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
+            ],
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "Long Covid"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-patricia-purtschert"
+              }
+            ],
+            "contributor": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-patricia-purtschert"
+              }
+            ],
+            "subjectOf": [
+              {
+                "@id": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand"
               }
             ],
             "hasPart": [
@@ -118,7 +176,50 @@
               }
             ]
           },
-
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-zita-bauer",
+            "name": "Zita Bauer"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jann-zosso",
+            "name": "Jann Zosso",
+            "url": "https://jannzosso.ch/",
+            "sameAs": [
+              "https://jannzosso.ch/",
+              "https://orcid.org/0000-0002-2671-7531"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jasna-cotting",
+            "name": "Jasna Cotting",
+            "subjectOf": [
+              {
+                "@id": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter"
+              }
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-marlen-reusser",
+            "name": "Marlen Reusser",
+            "url": "https://marlenreusser.com/",
+            "sameAs": [
+              "https://marlenreusser.com/",
+              "https://www.wikidata.org/wiki/Q30584542"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-patricia-purtschert",
+            "name": "Patricia Purtschert",
+            "honorificPrefix": "Prof.",
+            "sameAs": [
+              "https://www.izfg.unibe.ch/ueber_uns/team/personen/purtschert_patricia/index_ger.html"
+            ]
+          },
           {
             "@type": "Person",
             "@id": "https://solongcovid.ch/#person-iris-katharina-penner",
@@ -172,7 +273,50 @@
             "name": "Monica Greco",
             "honorificPrefix": "Prof."
           },
-
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "url": "https://www.srf.ch/news/gesellschaft/sechsteiliger-podcast-wie-ein-junger-freiburger-long-covid-ueberwand",
+            "name": "Wie ein junger Freiburger Long Covid überwand",
+            "datePublished": "2026-04-29",
+            "inLanguage": "de",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "about": {
+              "@id": "https://solongcovid.ch/#podcast"
+            },
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-zita-bauer"
+              }
+            ]
+          },
+          {
+            "@type": "NewsArticle",
+            "@id": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "url": "https://www.srf.ch/wissen/corona/umstrittene-therapie-long-covid-mit-hirntraining-behandeln-was-steckt-dahinter",
+            "name": "Long Covid mit Hirntraining behandeln: Was steckt dahinter?",
+            "inLanguage": "de",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SRF",
+              "url": "https://www.srf.ch/"
+            },
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              }
+            ]
+          },
           {
             "@type": "PodcastEpisode",
             "@id": "https://solongcovid.ch/#episode-1",
@@ -187,6 +331,14 @@
               {
                 "@id": "https://solongcovid.ch/#person-iris-katharina-penner"
               }
+            ],
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
             ]
           },
           {
@@ -195,7 +347,7 @@
             "url": "https://solongcovid.ch/#episode-2",
             "name": "Aha-Moment",
             "episodeNumber": 2,
-            "inLanguage": ["gsw-CH", "de-CH"],
+            "inLanguage": ["gsw-CH", "de-CH", "en"],
             "partOfSeries": {
               "@id": "https://solongcovid.ch/#podcast"
             },
@@ -206,6 +358,11 @@
               {
                 "@id": "https://solongcovid.ch/#person-antje-kallweit"
               }
+            ],
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
             ]
           },
           {
@@ -214,7 +371,7 @@
             "url": "https://solongcovid.ch/#episode-3",
             "name": "Science Fiction",
             "episodeNumber": 3,
-            "inLanguage": ["gsw-CH", "de-CH"],
+            "inLanguage": ["gsw-CH", "de-CH", "en"],
             "partOfSeries": {
               "@id": "https://solongcovid.ch/#podcast"
             },
@@ -228,6 +385,17 @@
               {
                 "@id": "https://solongcovid.ch/#person-silje-endresen-reme"
               }
+            ],
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              }
             ]
           },
           {
@@ -236,7 +404,7 @@
             "url": "https://solongcovid.ch/#episode-4",
             "name": "Eins, zwei, drei",
             "episodeNumber": 4,
-            "inLanguage": ["gsw-CH", "de-CH"],
+            "inLanguage": ["gsw-CH", "de-CH", "en"],
             "partOfSeries": {
               "@id": "https://solongcovid.ch/#podcast"
             },
@@ -247,6 +415,17 @@
               {
                 "@id": "https://solongcovid.ch/#person-andreas-immel"
               }
+            ],
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#person-jann-zosso"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-patricia-purtschert"
+              }
             ]
           },
           {
@@ -255,7 +434,7 @@
             "url": "https://solongcovid.ch/#episode-5",
             "name": "So long, Cohen",
             "episodeNumber": 5,
-            "inLanguage": ["gsw-CH", "de-CH"],
+            "inLanguage": ["gsw-CH", "de-CH", "en"],
             "partOfSeries": {
               "@id": "https://solongcovid.ch/#podcast"
             },
