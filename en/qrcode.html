@@ -88,32 +88,73 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": "https://solongcovid.ch/en/qrcode.html#webpage",
-        "url": "https://solongcovid.ch/en/qrcode.html",
-        "name": "Support | SO LONG COVID",
-        "description": "Ways to support the SO LONG COVID podcast through the carrier organization Shift Studio.",
-        "isPartOf": {
-          "@id": "https://solongcovid.ch/#website"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://solongcovid.ch/#shift-studio",
-          "name": "Shift Studio",
-          "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
-        },
-        "about": [
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://solongcovid.ch/en/qrcode.html#webpage",
+            "url": "https://solongcovid.ch/en/qrcode.html",
+            "name": "Support | SO LONG COVID",
+            "description": "Support the independent podcast project SO LONG COVID and help make research, exchange and new perspectives on recovery from Long Covid accessible.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "en",
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#podcast"
+              },
+              {
+                "@id": "https://solongcovid.ch/#shift-studio"
+              }
+            ]
+          },
           {
             "@type": "PodcastSeries",
             "@id": "https://solongcovid.ch/#podcast",
             "name": "SO LONG COVID",
-            "url": "https://solongcovid.ch/"
-          },
-          {
-            "@id": "https://solongcovid.ch/#shift-studio"
+            "url": "https://solongcovid.ch/",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
           }
-        ],
-        "inLanguage": "en"
+        ]
       }
     </script>
 
@@ -224,8 +265,8 @@
 
       <section class="container home-section">
         <p style="text-align: center">
-          <b>Shift Studio</b> by Jann Zosso and Zita Bauer is the association
-          behind SO LONG COVID.
+          <b>Shift Studio</b> by Jann Zosso and Zita Bauer is the non-profit
+          association behind SO LONG COVID.
         </p>
 
         <br />

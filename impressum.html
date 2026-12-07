@@ -60,15 +60,59 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": "https://solongcovid.ch/impressum.html#webpage",
-        "url": "https://solongcovid.ch/impressum.html",
-        "name": "Impressum | SO LONG COVID",
-        "description": "Rechtliche Hinweise, Haftungsausschluss und Urheberrechte.",
-        "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
-        },
-        "inLanguage": "de"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Schweizer Verein hinter dem unabhängigen Podcast-Projekt SO LONG COVID von Jann Zosso und Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://solongcovid.ch/impressum.html#webpage",
+            "url": "https://solongcovid.ch/impressum.html",
+            "name": "Impressum | SO LONG COVID",
+            "description": "Impressum, rechtliche Hinweise, Datenschutz und Haftungsausschluss von SO LONG COVID.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "de",
+            "about": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          }
+        ]
       }
     </script>
   </head>

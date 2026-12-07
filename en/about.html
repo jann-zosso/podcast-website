@@ -86,44 +86,127 @@
         ]
       }
     </script>
-
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "AboutPage",
-        "@id": "https://solongcovid.ch/en/about.html#about",
-        "url": "https://solongcovid.ch/en/about.html",
-        "name": "About | SO LONG COVID",
-        "description": "Background to the SO LONG COVID podcast, featuring the recovery stories of Jann Zosso, Jasna Cotting, Marlen Reusser and Patricia Purtschert: How did the idea come about, and why does it matter?",
-        "isPartOf": {
-          "@id": "https://solongcovid.ch/#website"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://solongcovid.ch/#shift-studio",
-          "name": "Shift Studio"
-        },
-        "inLanguage": "en",
-        "mainEntity": {
-          "@type": "PodcastSeries",
-          "@id": "https://solongcovid.ch/#podcast",
-          "name": "SO LONG COVID",
-          "url": "https://solongcovid.ch/"
-        },
-        "about": [
+        "@graph": [
           {
-            "@type": "Thing",
-            "name": "Long Covid"
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "AboutPage",
+            "@id": "https://solongcovid.ch/en/about.html#about",
+            "url": "https://solongcovid.ch/en/about.html",
+            "name": "About | SO LONG COVID",
+            "description": "Background to the SO LONG COVID podcast, featuring the recovery stories of Jann Zosso, Jasna Cotting, Marlen Reusser and Patricia Purtschert: How did the idea come about, and why does it matter?",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@id": "https://solongcovid.ch/#podcast"
+            },
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "Long Covid"
+              },
+              {
+                "@id": "https://jannzosso.ch/#person"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jasna-cotting"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-patricia-purtschert"
+              }
+            ],
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-iris-katharina-penner"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-paul-garner"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-antje-kallweit"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-howard-schubiner"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-silje-endresen-reme"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-andreas-immel"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-katrin-bopp"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-rainer-schaefert"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-monica-greco"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-zita-bauer"
+              }
+            ]
+          },
+          {
+            "@type": "PodcastSeries",
+            "@id": "https://solongcovid.ch/#podcast",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
           },
           {
             "@type": "Person",
             "@id": "https://jannzosso.ch/#person",
             "name": "Jann Zosso",
             "url": "https://jannzosso.ch/",
-            "sameAs": [
-              "https://jannzosso.ch/",
-              "https://orcid.org/0000-0002-2671-7531"
-            ]
+            "jobTitle": "Theoretical Physicist",
+            "sameAs": ["https://orcid.org/0000-0002-2671-7531"]
           },
           {
             "@type": "Person",
@@ -148,6 +231,64 @@
             "sameAs": [
               "https://www.izfg.unibe.ch/ueber_uns/team/personen/purtschert_patricia/index_ger.html"
             ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-zita-bauer",
+            "name": "Zita Bauer"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-iris-katharina-penner",
+            "name": "Iris-Katharina Penner",
+            "honorificPrefix": "Prof."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-paul-garner",
+            "name": "Paul Garner",
+            "honorificPrefix": "Prof."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-antje-kallweit",
+            "name": "Antje Kallweit",
+            "honorificPrefix": "Dr."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-howard-schubiner",
+            "name": "Howard Schubiner",
+            "honorificPrefix": "Prof."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-silje-endresen-reme",
+            "name": "Silje Endresen Reme",
+            "honorificPrefix": "Prof."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-andreas-immel",
+            "name": "Andreas Immel"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-katrin-bopp",
+            "name": "Katrin Bopp",
+            "honorificPrefix": "Dr."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-rainer-schaefert",
+            "name": "Rainer Schäfert",
+            "honorificPrefix": "Prof."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-monica-greco",
+            "name": "Monica Greco",
+            "honorificPrefix": "Prof."
           }
         ]
       }

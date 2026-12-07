@@ -89,25 +89,99 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Article",
-        "@id": "https://solongcovid.ch/en/recovery-jann.html#article",
-        "headline": "Long Covid Recovery Story - Jann Zosso",
-        "description": "Jann Zosso's personal recovery story about Long Covid, ME/CFS and his path back to health.",
-        "author": {
-          "@id": "https://jannzosso.ch/#person",
-          "@type": "Person",
-          "name": "Jann Zosso"
-        },
-        "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
-        },
-        "datePublished": "2024-10-01",
-        "dateModified": "2026-05",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://solongcovid.ch/en/recovery-jann.html"
-        },
-        "inLanguage": "en"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://solongcovid.ch/en/recovery-jann.html#webpage",
+            "url": "https://solongcovid.ch/en/recovery-jann.html",
+            "name": "Long Covid Recovery Story by Jann Zosso | SO LONG COVID",
+            "description": "Jann Zosso's personal recovery story: Long Covid, ME/CFS and his return to life through a neuroplastic understanding of persistent symptoms and symptom reprocessing.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@id": "https://solongcovid.ch/en/recovery-jann.html#article"
+            }
+          },
+          {
+            "@type": "Article",
+            "@id": "https://solongcovid.ch/en/recovery-jann.html#article",
+            "headline": "Long Covid Recovery Story - Jann Zosso",
+            "description": "Jann Zosso's personal recovery story about Long Covid, ME/CFS and his path back to health.",
+            "author": {
+              "@id": "https://jannzosso.ch/#person"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "mainEntityOfPage": {
+              "@id": "https://solongcovid.ch/en/recovery-jann.html#webpage"
+            },
+            "inLanguage": "en",
+            "url": "https://solongcovid.ch/en/recovery-jann.html",
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "Long Covid"
+              },
+              {
+                "@id": "https://jannzosso.ch/#person"
+              }
+            ],
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "translationOfWork": {
+              "@id": "https://solongcovid.ch/genesung-jann.html#article"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jannzosso.ch/#person",
+            "name": "Jann Zosso",
+            "url": "https://jannzosso.ch/",
+            "jobTitle": "Theoretical Physicist",
+            "sameAs": ["https://orcid.org/0000-0002-2671-7531"]
+          }
+        ]
       }
     </script>
 

@@ -89,18 +89,66 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": "https://solongcovid.ch/en/resources.html#webpage",
-        "url": "https://solongcovid.ch/en/resources.html",
-        "name": "Resources | SO LONG COVID",
-        "description": "Selected English-language resources on Long Covid, ME/CFS, chronic pain, neuroplastic symptoms, modern pain science and mind-body approaches.",
-        "isPartOf": {
-          "@id": "https://solongcovid.ch/#website"
-        },
-        "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
-        },
-        "inLanguage": "en"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://solongcovid.ch/en/resources.html#webpage",
+            "url": "https://solongcovid.ch/en/resources.html",
+            "name": "Resources | SO LONG COVID",
+            "description": "Selected English-language resources on recovery from Long Covid, ME/CFS, chronic pain and other persistent neuroplastic symptoms, including recovery stories, pain science and mind-body approaches.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "en",
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "Long Covid"
+              },
+              {
+                "@type": "Thing",
+                "name": "ME/CFS"
+              }
+            ]
+          }
+        ]
       }
     </script>
 

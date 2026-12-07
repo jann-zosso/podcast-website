@@ -89,18 +89,242 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "AboutPage",
-        "@id": "https://solongcovid.ch/en/team.html#about",
-        "url": "https://solongcovid.ch/en/team.html",
-        "name": "Team | SO LONG COVID",
-        "description": "The team, contributors and supporters behind the SO LONG COVID podcast.",
-        "isPartOf": {
-          "@id": "https://solongcovid.ch/#website"
-        },
-        "publisher": {
-          "@id": "https://solongcovid.ch/#organization"
-        },
-        "inLanguage": "en"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#organization",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
+            "sameAs": [
+              "https://www.instagram.com/so.long.covid/",
+              "https://www.youtube.com/@SOLONGCOVID"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "general inquiries",
+                "email": "solongcovid@proton.me",
+                "availableLanguage": ["de", "en", "fr"]
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://solongcovid.ch/#shift-studio",
+            "name": "Shift Studio",
+            "description": "Swiss association behind the independent SO LONG COVID podcast project by Jann Zosso and Zita Bauer."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://solongcovid.ch/#website",
+            "url": "https://solongcovid.ch/",
+            "name": "SO LONG COVID",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            }
+          },
+          {
+            "@type": "AboutPage",
+            "@id": "https://solongcovid.ch/en/team.html#about",
+            "url": "https://solongcovid.ch/en/team.html",
+            "name": "Team | SO LONG COVID",
+            "description": "Meet the team behind SO LONG COVID, led by Zita Bauer and Jann Zosso, along with the contributors and supporters who made the podcast possible.",
+            "isPartOf": {
+              "@id": "https://solongcovid.ch/#website"
+            },
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "inLanguage": "en",
+            "about": [
+              {
+                "@id": "https://solongcovid.ch/#podcast"
+              },
+              {
+                "@id": "https://jannzosso.ch/#person"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-zita-bauer"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-moritz-widrig"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-janos-mijnssen"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-christina-baron"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-stella-bollinger"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-franziska-engelhardt"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-irene-mueller"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-silio-keiser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jakub-svehla"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-nathalie-jufer"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-martina-waldis"
+              }
+            ],
+            "mentions": [
+              {
+                "@id": "https://solongcovid.ch/#person-marlen-reusser"
+              }
+            ]
+          },
+          {
+            "@type": "PodcastSeries",
+            "@id": "https://solongcovid.ch/#podcast",
+            "name": "SO LONG COVID",
+            "url": "https://solongcovid.ch/",
+            "publisher": {
+              "@id": "https://solongcovid.ch/#shift-studio"
+            },
+            "author": [
+              {
+                "@id": "https://solongcovid.ch/#person-zita-bauer"
+              },
+              {
+                "@id": "https://jannzosso.ch/#person"
+              }
+            ],
+            "contributor": [
+              {
+                "@id": "https://solongcovid.ch/#person-moritz-widrig"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-janos-mijnssen"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-christina-baron"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-stella-bollinger"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-franziska-engelhardt"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-irene-mueller"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-silio-keiser"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-jakub-svehla"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-nathalie-jufer"
+              },
+              {
+                "@id": "https://solongcovid.ch/#person-martina-waldis"
+              }
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jannzosso.ch/#person",
+            "name": "Jann Zosso",
+            "url": "https://jannzosso.ch/",
+            "jobTitle": "Theoretical Physicist",
+            "sameAs": ["https://orcid.org/0000-0002-2671-7531"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-zita-bauer",
+            "name": "Zita Bauer",
+            "sameAs": ["https://www.linkedin.com/in/zita-bauer-1b3b01200/"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-marlen-reusser",
+            "name": "Marlen Reusser",
+            "url": "https://marlenreusser.com/",
+            "sameAs": [
+              "https://marlenreusser.com/",
+              "https://www.wikidata.org/wiki/Q30584542"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-moritz-widrig",
+            "name": "Moritz Widrig",
+            "description": "Original music for SO LONG COVID.",
+            "url": "https://www.mrotiz.com/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-janos-mijnssen",
+            "name": "Janos Mijnssen",
+            "description": "Original music for SO LONG COVID.",
+            "url": "https://janosmijnssen.com/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-christina-baron",
+            "name": "Christina Baron",
+            "description": "Mastering for SO LONG COVID."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-stella-bollinger",
+            "name": "Stella Bollinger",
+            "description": "Editorial support for SO LONG COVID.",
+            "sameAs": ["https://www.digezz.ch/author/stella-bollinger/"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-franziska-engelhardt",
+            "name": "Franziska Engelhardt",
+            "description": "Story consulting for SO LONG COVID.",
+            "url": "https://www.franziskaengelhardt.ch/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-irene-mueller",
+            "name": "Irene Müller",
+            "description": "Voice direction for SO LONG COVID."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-silio-keiser",
+            "name": "Silio Keiser",
+            "description": "Visual identity for SO LONG COVID.",
+            "sameAs": ["https://www.linkedin.com/in/silio-keiser/"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-jakub-svehla",
+            "name": "Jakub Svehla",
+            "description": "Logo animation for SO LONG COVID.",
+            "url": "https://jakubsvehla.com/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-nathalie-jufer",
+            "name": "Nathalie Jufer",
+            "description": "PR and photography for SO LONG COVID.",
+            "url": "https://njufer.cargo.site/"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://solongcovid.ch/#person-martina-waldis",
+            "name": "Martina Waldis",
+            "description": "PR for SO LONG COVID."
+          }
+        ]
       }
     </script>
 
