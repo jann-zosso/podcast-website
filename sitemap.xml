@@ -9,7 +9,7 @@
   <!-- Home -->
   <url>
     <loc>https://solongcovid.ch/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -17,7 +17,7 @@
   <!-- About -->
   <url>
     <loc>https://solongcovid.ch/about.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,7 +25,7 @@
   <!-- Ressourcen -->
   <url>
     <loc>https://solongcovid.ch/ressourcen.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -33,7 +33,7 @@
   <!-- Recovery story: Jann -->
   <url>
     <loc>https://solongcovid.ch/genesung-jann.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -41,7 +41,7 @@
   <!-- Resonanz -->
   <url>
     <loc>https://solongcovid.ch/resonanz.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -49,7 +49,7 @@
   <!-- Team -->
   <url>
     <loc>https://solongcovid.ch/team.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -57,7 +57,7 @@
   <!-- Support / QR Code -->
   <url>
     <loc>https://solongcovid.ch/qrcode.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -65,7 +65,7 @@
   <!-- Impressum -->
   <url>
     <loc>https://solongcovid.ch/impressum.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -78,7 +78,7 @@
   <!-- Home -->
   <url>
     <loc>https://solongcovid.ch/en/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -86,7 +86,7 @@
   <!-- About -->
   <url>
     <loc>https://solongcovid.ch/en/about.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -94,7 +94,7 @@
   <!-- Resources -->
   <url>
     <loc>https://solongcovid.ch/en/resources.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -102,7 +102,7 @@
   <!-- Recovery story: Jann -->
   <url>
     <loc>https://solongcovid.ch/en/recovery-jann.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -110,7 +110,7 @@
   <!-- Resonance -->
   <url>
     <loc>https://solongcovid.ch/en/resonance.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -118,7 +118,7 @@
   <!-- Team -->
   <url>
     <loc>https://solongcovid.ch/en/team.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -126,7 +126,7 @@
   <!-- Support -->
   <url>
     <loc>https://solongcovid.ch/en/qrcode.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -134,7 +134,7 @@
   <!-- Imprint -->
   <url>
     <loc>https://solongcovid.ch/en/impressum.html</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

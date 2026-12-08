@@ -58,25 +58,6 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://solongcovid.ch/#organization",
-        "name": "SO LONG COVID",
-        "url": "https://solongcovid.ch/",
-        "logo": "https://solongcovid.ch/assets/img/SLCLogo.png",
-        "sameAs": ["https://www.instagram.com/so.long.covid/"],
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "contactType": "general inquiries",
-            "email": "solongcovid@proton.me",
-            "availableLanguage": ["de", "en", "fr"]
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
         "@graph": [
           {
             "@type": "Organization",
@@ -226,13 +207,14 @@
             "@id": "https://jannzosso.ch/#person",
             "name": "Jann Zosso",
             "url": "https://jannzosso.ch/",
-            "jobTitle": "Theoretical Physicist",
+            "jobTitle": ["Theoretischer Physiker", "Wissenschaftsjournalist"],
             "sameAs": ["https://orcid.org/0000-0002-2671-7531"]
           },
           {
             "@type": "Person",
             "@id": "https://solongcovid.ch/#person-zita-bauer",
             "name": "Zita Bauer",
+            "jobTitle": ["Audiojournalistin", "Sozialanthropologin"],
             "sameAs": ["https://www.linkedin.com/in/zita-bauer-1b3b01200/"]
           },
           {
@@ -341,7 +323,7 @@
     <header>
       <nav class="navbar">
         <div class="logo-area">
-          <a href="index.html" class="logo-link">
+          <a href="/" class="logo-link">
             <img
               src="assets/img/SLCLogoOrange.png"
               alt="SO LONG COVID"
@@ -355,7 +337,7 @@
           </a>
         </div>
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
+          <li><a href="/">Home</a></li>
           <li>
             <a href="about.html">About</a>
           </li>
@@ -381,7 +363,7 @@
         <button class="close-btn" id="closeMenu">×</button>
 
         <ul class="mobile-nav-links">
-          <li><a href="index.html">Home</a></li>
+          <li><a href="/">Home</a></li>
           <li>
             <a href="about.html">About</a>
           </li>
