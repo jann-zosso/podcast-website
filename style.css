@@ -652,6 +652,26 @@ section {
   color: #fff;
 }
 
+/* English trailer button */
+.podcast-trailer .episode-youtube-btn {
+  padding: 14px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  background: var(--slc-blue);
+  gap: 12px;
+  width: auto;
+  color: #fff;
+}
+
+.podcast-trailer .episode-youtube-btn i {
+  font-size: 1.4rem;
+}
+
+.podcast-trailer .episode-youtube-btn:hover {
+  background: var(--slc-orange);
+  color: #fff;
+}
+
 /* TABLET / MOBILE */
 
 @media (max-width: 700px) {
